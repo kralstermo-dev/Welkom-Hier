@@ -36,7 +36,7 @@ const app = new App({
         } catch (error) {
             logger.error('Failed to add reaction:', error);
         }
-        }
+    }
 });
 
     app.message(/milk/i, async ({ message, client, logger }) => {
